@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: wheat;
+}
+
+.container {
+    width: 80%;
+    margin: 20px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.skills-list {
+    list-style-type: none; 
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills-list li {
+    background-color: #5b548a;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Programming Contests emphasis */
+.skills-list li.highlight {
+    background-color: #00feba;
+    color: #5b548a;
+    font-weight: 700;
+}
+
+.achievement {
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+}
+a{
+    text-decoration: none;
+    color : ;
+}
+
+.profile-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+.header-bio h1 {
+    font-size: 40px;
+}
+
+.header-bio h3 {
+    font-size: 20px;
+    color: gray;
+}
+
+.header-contact p a {
+    text-decoration: none;
+    color: #333;
+}
+
+/* Layout */
+.content {
+    display: flex;
+    margin: 20px 0;
+}
+
+.left-div {
+    width: 30%;
+}
+
+.right-div {
+    width: 70%;
+}
+
+.common-hr {
+    margin: 20px 0;
+}
+
+.clear-div {
+    clear: both;
+}
+
+/* Education boxes */
+.education-template-left,
+.education-template-right {
+    margin-bottom: 20px;
+}
+
+/* Footer */
+.footer-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.footer-container a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+}
+
+.footer-container p {
+    margin-top: 10px;
+}
